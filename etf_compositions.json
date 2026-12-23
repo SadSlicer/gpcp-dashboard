@@ -1,0 +1,362 @@
+{
+  "S&P 500": {
+    "isin": "FR0011871128",
+    "ticker": "PSP5.PA",
+    "issuer": "Amundi",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=FR0011871128",
+    "last_verified": "2026-12-23",
+    "geo": {
+      "USA": 97.48,
+      "Ireland": 1.2,
+      "Other": 1.32
+    },
+    "sector": {
+      "Tech": 45.77,
+      "Financials": 13.1,
+      "Healthcare": 9.58,
+      "Consumer Staples": 8.97,
+      "Other": 22.58
+    },
+    "last_auto_refresh": "2026-12-23",
+    "last_auto_refresh_source": "JustETF exposure tables",
+    "source_pdf": "https://api.fundinfo.com/document/f4252c57e168ae73aaa32830506a5e50_404277/MR_FR_fr_FR0011871128_YES_2026-06-30.pdf"
+  },
+  "NASDAQ": {
+    "isin": "FR0011871110",
+    "ticker": "PUST.PA",
+    "issuer": "Amundi",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=FR0011871110",
+    "last_verified": "2026-12-23",
+    "geo": {
+      "USA": 95.02,
+      "Ireland": 1.72,
+      "Netherlands": 1.21,
+      "Canada": 1.02,
+      "UK": 0.6,
+      "Other": 0.43
+    },
+    "sector": {
+      "Tech": 53.37,
+      "Communication": 14.67,
+      "Consumer Disc.": 12.08,
+      "Consumer Staples": 7.64,
+      "Healthcare": 5.27,
+      "Industrials": 3.88,
+      "Utilities": 1.21,
+      "Materials": 1.17,
+      "Energy": 0.47,
+      "Financials": 0.24
+    },
+    "last_auto_refresh": "2026-12-23",
+    "last_auto_refresh_source": "official factsheet (fundinfo)",
+    "source_pdf": "https://api.fundinfo.com/document/47ee90d591c7d09c72e6451e3127e2bf_467199/MR_FR_fr_FR0011871110_YES_2026-11-30.pdf"
+  },
+  "Russel 2000": {
+    "isin": "LU1681038672",
+    "ticker": "RS2K.PA",
+    "issuer": "Amundi",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=LU1681038672",
+    "last_verified": "2026-12-23",
+    "geo": {
+      "USA": 100.0
+    },
+    "sector": {
+      "Healthcare": 20.63,
+      "Financials": 19.21,
+      "Industrials": 14.0,
+      "Tech": 13.59,
+      "Consumer Disc.": 8.9,
+      "Energy": 6.66,
+      "Real Estate": 5.71,
+      "Materials": 4.18,
+      "Utilities": 2.71,
+      "Communication": 2.46,
+      "Consumer Staples": 1.95
+    },
+    "last_auto_refresh": "2026-12-23",
+    "last_auto_refresh_source": "official factsheet (fundinfo)",
+    "source_pdf": "https://api.fundinfo.com/document/385d20120d412b0e971c4395d036ea9a_501988/MR_FR_fr_LU1681038672_YES_2026-09-30.pdf"
+  },
+  "Stoxx 600": {
+    "isin": "FR0011550193",
+    "ticker": "ETZ.PA",
+    "issuer": "BNP Paribas",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=FR0011550193",
+    "last_verified": "2026-12-23",
+    "geo": {
+      "UK": 19.15,
+      "France": 13.61,
+      "Germany": 12.83,
+      "Netherlands": 8.88,
+      "Italy": 5.08,
+      "Finland": 1.82,
+      "Belgium": 1.55,
+      "Austria": 0.62,
+      "Portugal": 0.28,
+      "Other": 36.18
+    },
+    "sector": {
+      "Financials": 24.63,
+      "Industrials": 18.16,
+      "Healthcare": 13.49,
+      "Tech": 8.52,
+      "Consumer Staples": 8.42,
+      "Consumer Disc.": 6.37,
+      "Energy": 6.27,
+      "Materials": 5.48,
+      "Utilities": 4.91,
+      "Communication": 2.74,
+      "Other": 1.01
+    },
+    "last_auto_refresh": "2026-12-23",
+    "last_auto_refresh_source": "official factsheet (fundinfo)",
+    "source_pdf": "https://api.fundinfo.com/document/50d1c593c2ee4a99bf5760df17a43a48_179012/MR_FR_fr_FR0011550193_YES_2026-11-30.pdf"
+  },
+  "IBEX": {
+    "isin": "FR0010655746",
+    "ticker": "CS1.PA",
+    "issuer": "Amundi",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=FR0010655746",
+    "last_verified": "2026-12-23",
+    "geo": {
+      "Spain": 93.53,
+      "Netherlands": 3.36,
+      "United Kingdom": 2.26,
+      "Other": 0.85
+    },
+    "sector": {
+      "Financials": 42.12,
+      "Fournisseur": 20.0,
+      "Industrials": 15.62,
+      "Consumer Disc.": 11.28,
+      "Other": 10.98
+    },
+    "last_auto_refresh": "2026-12-23",
+    "last_auto_refresh_source": "JustETF exposure tables",
+    "source_pdf": "https://api.fundinfo.com/document/658bea8ff9c7564f2fa1a643a1b268be_448547/MR_FR_fr_FR0010655746_YES_2026-11-30.pdf"
+  },
+  "TOPIX": {
+    "isin": "FR0013411980",
+    "ticker": "PTPXE.PA",
+    "issuer": "Amundi",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=FR0013411980",
+    "last_verified": "2026-12-23",
+    "geo": {
+      "Japan": 100.0
+    },
+    "sector": {
+      "Industrials": 25.75,
+      "Financials": 19.1,
+      "Tech": 15.78,
+      "Consumer Disc.": 14.09,
+      "Communication": 6.56,
+      "Materials": 5.27,
+      "Healthcare": 4.99,
+      "Consumer Staples": 4.68,
+      "Real Estate": 1.58,
+      "Utilities": 1.26,
+      "Energy": 0.94
+    },
+    "last_auto_refresh": "2026-12-23",
+    "last_auto_refresh_source": "official factsheet (fundinfo)",
+    "source_pdf": "https://api.fundinfo.com/document/1e76e532d91f89dc1330cd3581d3cfa8_568804/MR_FR_fr_FR0013411980_YES_2026-09-30.pdf"
+  },
+  "Emerging ESG": {
+    "isin": "FR0013412020",
+    "ticker": "PAEEM.PA",
+    "issuer": "Amundi",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=FR0013412020",
+    "last_verified": "2026-12-23",
+    "geo": {
+      "Taiwan": 29.18,
+      "South Korea": 20.17,
+      "China": 19.63,
+      "India": 11.42,
+      "Brazil": 3.93,
+      "South Africa": 3.19,
+      "Saudi Arabia": 2.37,
+      "Mexico": 1.8,
+      "Poland": 1.25,
+      "UAE": 1.24,
+      "Malaysia": 1.0,
+      "Thailand": 0.9,
+      "Greece": 0.56,
+      "Other": 3.36
+    },
+    "sector": {
+      "Tech": 42.59,
+      "Financials": 20.55,
+      "Consumer Disc.": 7.56,
+      "Industrials": 5.99,
+      "Communication": 5.96,
+      "Materials": 5.27,
+      "Energy": 3.28,
+      "Consumer Staples": 2.99,
+      "Healthcare": 2.77,
+      "Utilities": 1.67,
+      "Real Estate": 1.37
+    },
+    "last_auto_refresh": "2026-12-23",
+    "last_auto_refresh_source": "official factsheet (fundinfo)",
+    "source_pdf": "https://api.fundinfo.com/document/a42aa1d224b368b9c442a7a4e80119da_499733/MR_FR_fr_FR0013412020_YES_2026-10-31.pdf"
+  },
+  "AAPL": {
+    "isin": "",
+    "ticker": "AAPL",
+    "issuer": "—",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=",
+    "last_verified": "2026-06-01",
+    "geo": {
+      "United States": 100.0
+    },
+    "sector": {
+      "Technology": 100.0
+    },
+    "last_auto_refresh": "2026-06-01",
+    "last_auto_refresh_source": "yfinance.info (stock)"
+  },
+  "Apple": {
+    "isin": "",
+    "ticker": "AAPL",
+    "issuer": "—",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=",
+    "last_verified": "2026-06-01",
+    "geo": {
+      "United States": 100.0
+    },
+    "sector": {
+      "Technology": 100.0
+    },
+    "last_auto_refresh": "2026-06-01",
+    "last_auto_refresh_source": "yfinance.info (stock)"
+  },
+  "COCA": {
+    "isin": "",
+    "ticker": "KO",
+    "issuer": "—",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=",
+    "last_verified": "2026-06-01",
+    "geo": {
+      "United States": 100.0
+    },
+    "sector": {
+      "Consumer Defensive": 100.0
+    },
+    "last_auto_refresh": "2026-06-01",
+    "last_auto_refresh_source": "yfinance.info (stock)"
+  },
+  "Nvidia": {
+    "isin": "",
+    "ticker": "NVDA",
+    "issuer": "—",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=",
+    "last_verified": "2026-06-02",
+    "geo": {
+      "United States": 100.0
+    },
+    "sector": {
+      "Technology": 100.0
+    },
+    "last_auto_refresh": "2026-06-02",
+    "last_auto_refresh_source": "yfinance.info (stock)"
+  },
+  "Coca": {
+    "isin": "",
+    "ticker": "KO",
+    "issuer": "—",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=",
+    "last_verified": "2026-06-02",
+    "geo": {
+      "United States": 100.0
+    },
+    "sector": {
+      "Consumer Defensive": 100.0
+    },
+    "last_auto_refresh": "2026-06-02",
+    "last_auto_refresh_source": "yfinance.info (stock)"
+  },
+  "Catterpilar": {
+    "isin": "",
+    "ticker": "CAT",
+    "issuer": "—",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=",
+    "last_verified": "2026-06-03",
+    "geo": {
+      "United States": 100.0
+    },
+    "sector": {
+      "Industrials": 100.0
+    },
+    "last_auto_refresh": "2026-06-03",
+    "last_auto_refresh_source": "yfinance.info (stock)"
+  },
+  "CAT": {
+    "isin": "",
+    "ticker": "CAT",
+    "issuer": "—",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=",
+    "last_verified": "2026-06-03",
+    "geo": {
+      "United States": 100.0
+    },
+    "sector": {
+      "Industrials": 100.0
+    },
+    "last_auto_refresh": "2026-06-03",
+    "last_auto_refresh_source": "yfinance.info (stock)"
+  },
+  "SpaceX": {
+    "isin": "",
+    "ticker": "",
+    "issuer": "—",
+    "factsheet_url": "",
+    "last_verified": "2026-06-23",
+    "geo": {
+      "United States": 100.0
+    },
+    "sector": {
+      "Industrials": 100.0
+    },
+    "last_auto_refresh": "2026-06-23",
+    "last_auto_refresh_source": "manual (private company)"
+  },
+  "Emerging Asia ESG": {
+    "isin": "FR0013412012",
+    "ticker": "PAASI.PA",
+    "issuer": "Amundi",
+    "factsheet_url": "https://www.justetf.com/fr/etf-profile.html?isin=FR0013412012",
+    "last_verified": "2026-12-23",
+    "geo": {
+      "Taiwan": 34.45,
+      "China": 25.21,
+      "South Korea": 21.59,
+      "India": 15.56,
+      "Thailand": 1.24,
+      "Malaysia": 1.06,
+      "Indonesia": 0.53,
+      "Other": 0.36
+    },
+    "sector": {
+      "Tech": 48.61,
+      "Financials": 18.04,
+      "Consumer Disc.": 9.43,
+      "Communication": 6.43,
+      "Industrials": 5.53,
+      "Healthcare": 3.81,
+      "Energy": 2.26,
+      "Materials": 2.22,
+      "Consumer Staples": 2.13,
+      "Utilities": 0.77,
+      "Real Estate": 0.77
+    },
+    "last_auto_refresh": "2026-12-23",
+    "last_auto_refresh_source": "official factsheet (fundinfo)",
+    "source_pdf": "https://api.fundinfo.com/document/65409233119c47b7460c76f78d71e354_492510/MR_FR_fr_FR0013412012_YES_2026-11-30.pdf"
+  },
+  "_meta": {
+    "format_version": 1,
+    "description": "Sector and geographic breakdowns for each ETF in the GPCP portfolio. Used by the Pro > Sector / Geo Exposure sub-tab. These numbers are AUTO-SCRAPED on the 15th of each month by monthly_compositions_update.py, which downloads each fund's official month-end factsheet PDF (Amundi/BNP via fundinfo, discovered through justETF) and parses the sector + country tables. IBEX has no monthly factsheet on fundinfo, so its sector data falls back to yfinance (geo stays manual = Spain 100%). The dashboard then weights each ETF by its current portfolio value automatically. last_auto_refresh / last_auto_refresh_source / source_pdf record provenance. To force a refresh now: .venv/bin/python monthly_compositions_update.py",
+    "source": "Official issuer factsheets (Amundi, BNP Paribas) via api.fundinfo.com; IBEX sector via yfinance",
+    "monthly_refresh_day": 15
+  }
+}
